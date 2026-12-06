@@ -879,7 +879,7 @@
     <!-- 材料入力（教員用） -->
     <div class="tab-buttons">
       <button class="tab-btn active" id="tWoodBtn" onclick="switchTeacherTab('wood')">📐 体積計算（木材・アクリル・スタイロなど）</button>
-      <button class="tab-btn" id="tFilamentBtn" onclick="switchTeacherTab('filament')">⚖️ 重さ計算（フィラメントなど）</button>
+      <button class="tab-btn" id="tFilamentBtn" onclick="switchTeacherTab('filament')">⚖️ 重さ計算（フィラメント・シリコンなど）</button>
       <button class="tab-btn" id="tOtherBtn" onclick="switchTeacherTab('other')">📦 その他</button>
     </div>
 
@@ -1018,7 +1018,7 @@
 
     <div class="tab-buttons">
       <button class="tab-btn active" id="peWoodBtn" onclick="switchPriceTab('wood')">📐 体積計算（木材・アクリル・スタイロなど）</button>
-      <button class="tab-btn" id="peFilamentBtn" onclick="switchPriceTab('filament')">⚖️ 重さ計算（フィラメントなど）</button>
+      <button class="tab-btn" id="peFilamentBtn" onclick="switchPriceTab('filament')">⚖️ 重さ計算（フィラメント・シリコンなど）</button>
       <button class="tab-btn" id="peOtherBtn" onclick="switchPriceTab('other')">📦 その他プリセット</button>
     </div>
 
@@ -1171,7 +1171,7 @@
 
     <div class="tab-buttons">
       <button class="tab-btn active" data-tab="wood" onclick="switchTab('wood')">📐 体積計算（木材・アクリル・スタイロなど）</button>
-      <button class="tab-btn" data-tab="filament" onclick="switchTab('filament')">⚖️ 重さ計算（フィラメントなど）</button>
+      <button class="tab-btn" data-tab="filament" onclick="switchTab('filament')">⚖️ 重さ計算（フィラメント・シリコンなど）</button>
       <button class="tab-btn" data-tab="other" onclick="switchTab('other')">📦 その他</button>
     </div>
 
@@ -1592,6 +1592,7 @@ const DEFAULT_FILAMENT_PRICES = [
   { name: 'ABS',                pricePerG: 3.5  },
   { name: 'TPU（フレキシブル）', pricePerG: 6.0  },
   { name: '木質PLA',            pricePerG: 7.0  },
+  { name: 'シリコン（信越KE-12・食品用HTV-2000）', pricePerG: 4.0 },
 ];
 const DEFAULT_OTHER_PRICES = [];
 
